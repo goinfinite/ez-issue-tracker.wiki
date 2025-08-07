@@ -1,1 +1,1 @@
-Welcome to the ez-issue-tracker wiki!
+![infinite-ez-containers-filters](https://github.com/user-attachments/assets/ad9220db-fa8d-41b1-bc8e-c9380ba5d8f3)
