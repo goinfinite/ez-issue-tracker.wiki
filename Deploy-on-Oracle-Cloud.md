@@ -182,7 +182,7 @@ We recommend creating one allowing traffic to the ports you intent to expose to 
 1. Upload the Infinite Ez zipped binary to it, unzip it and set the **execute** permission:
 
     ```bash
-    curl -skL https://github.com/goinfinite/ez-issue-tracker/releases/download/v0.1.1/ez_0-1-3_x86_64.tar.gz -o /var/infinite/ez.tar.gz
+    curl -skL https://github.com/goinfinite/ez-issue-tracker/releases/download/v0.1.3/ez_0-1-3_x86_64.tar.gz -o /var/infinite/ez.tar.gz
     tar -xzf /var/infinite/ez.tar.gz -C /var/infinite/
     chmod +x /var/infinite/ez
     ```
